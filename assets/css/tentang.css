@@ -1,0 +1,353 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8faf8;
+            color: #1a3a2a;
+        }
+
+        h1, h2, h3, h4, h5, .navbar-brand, .btn {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            padding: 1rem 0;
+        }
+
+        .navbar-brand {
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: #2e7d32 !important;
+        }
+
+        .navbar-brand i {
+            color: #ff9800;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: #4a6a4a !important;
+            margin: 0 0.5rem;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #ff9800 !important;
+        }
+
+        .btn-cta {
+            background: #ff9800;
+            border: none;
+            color: white;
+            padding: 8px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            background: #f57c00;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 2px solid #2e7d32;
+            background: transparent;
+            color: #2e7d32;
+            padding: 8px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline:hover {
+            background: #2e7d32;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 7rem 0 4rem;
+            background: linear-gradient(135deg, #e8f5e9 0%, #ffffff 100%);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #1a4a2a;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            color: #ff9800;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #5a7a5a;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        /* Featured Person */
+        .featured-person {
+            margin-bottom: 3rem;
+            border-bottom: 1px solid #e0ede0;
+            padding-bottom: 3rem;
+        }
+
+        .featured-person:last-child {
+            border-bottom: none;
+        }
+
+        .person-image {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .person-image img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            display: block;
+        }
+
+        .person-name {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #1a4a2a;
+            margin-bottom: 0.5rem;
+        }
+
+        .person-role {
+            font-size: 1rem;
+            color: #ff9800;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .person-quote {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #2e7d32;
+            margin: 1rem 0;
+            padding-left: 1rem;
+            border-left: 4px solid #ff9800;
+        }
+
+        .person-story {
+            color: #5a7a5a;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .person-stats {
+            display: flex;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: #f0f7f0;
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+        }
+
+        .stat-number {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #ff9800;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: #6b8c6b;
+        }
+
+        .badge-list {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .badge-list span {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        /* Learning Section */
+        .learning-section {
+            background: #f0f7f0;
+            padding: 4rem 0;
+        }
+
+        .learning-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .learning-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .learning-icon {
+            width: 70px;
+            height: 70px;
+            background: #e8f5e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+
+        .learning-icon i {
+            font-size: 1.8rem;
+            color: #ff9800;
+        }
+
+        .learning-card h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .learning-card p {
+            font-size: 0.9rem;
+            color: #6b8c6b;
+            margin: 0;
+        }
+
+        /* Common Thread */
+        .thread-section {
+            padding: 4rem 0;
+            background: #2e7d32;
+            color: white;
+        }
+
+        .thread-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .thread-item i {
+            font-size: 2.5rem;
+            color: #ff9800;
+            margin-bottom: 1rem;
+        }
+
+        .thread-item h5 {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .thread-item p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        /* Creator Section */
+        .creator-section {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #1a3520, #2e7d32);
+            color: white;
+        }
+
+        .creator-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .creator-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ff9800;
+        }
+
+        /* Section Title */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: #1a4a2a;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #ff9800;
+            margin: 0.5rem auto 0;
+            border-radius: 10px;
+        }
+
+        .section-title.white {
+            color: white;
+        }
+
+        /* Footer */
+        .footer {
+            background: #0a2a12;
+            color: #c8e6c9;
+            padding: 3rem 0 2rem;
+        }
+
+        .footer a {
+            color: #c8e6c9;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #ff9800;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 6rem 0 3rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .person-name {
+                font-size: 1.5rem;
+                margin-top: 1rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+            .person-stats {
+                gap: 1rem;
+            }
+        }

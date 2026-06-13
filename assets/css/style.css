@@ -1,0 +1,235 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f8fdf8;
+            color: #1e2f2f;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .navbar-brand, .btn, .hero-title {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Navbar custom */
+        .navbar {
+            background-color: #ffffffdd;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 32, 0, 0.05);
+            transition: all 0.3s ease;
+            padding: 0.8rem 0;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: #2b5e3b !important;
+            letter-spacing: -0.5px;
+        }
+        .navbar-brand i {
+            color: #4caf50;
+            font-size: 1.8rem;
+            margin-right: 5px;
+        }
+        .nav-link {
+            font-weight: 500;
+            color: #2d5a2c !important;
+            margin: 0 0.3rem;
+            transition: 0.2s;
+        }
+        .nav-link:hover {
+            color: #ff9800 !important;
+            transform: translateY(-2px);
+        }
+        .btn-cta {
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            border: none;
+            color: white;
+            padding: 8px 24px;
+            border-radius: 40px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .btn-cta:hover {
+            background: linear-gradient(135deg, #1b5e20, #0a3b0e);
+            transform: scale(1.02);
+            color: white;
+        }
+
+        /* Hero Section dengan background inspirasi */
+        .hero-section {
+            background: linear-gradient(120deg, #e9f7e1 0%, #c8e6c9 100%);
+            padding: 4rem 0 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section::before {
+            content: "🌍 ♻️";
+            font-size: 380px;
+            opacity: 0.08;
+            position: absolute;
+            bottom: -60px;
+            right: -50px;
+            pointer-events: none;
+            white-space: pre;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #1c441f;
+            line-height: 1.2;
+        }
+        .hero-title span {
+            color: #ff8c42;
+            background: #fff1e0;
+            display: inline-block;
+            padding: 0 0.3rem;
+            border-radius: 20px;
+        }
+        .hero-lead {
+            font-size: 1.2rem;
+            color: #2c5e2c;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+        .card-stat {
+            background: white;
+            border-radius: 30px;
+            padding: 0.8rem 1.5rem;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+            border: none;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #2e7d32;
+            margin-bottom: 0;
+        }
+
+        /* Section pollution reality */
+        .section-title {
+            font-weight: 700;
+            font-size: 2.2rem;
+            border-left: 7px solid #ff9800;
+            padding-left: 20px;
+            margin-bottom: 2rem;
+            color: #1f3b1a;
+        }
+        .pollution-card {
+            border: none;
+            border-radius: 28px;
+            overflow: hidden;
+            transition: 0.3s ease;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.05);
+            background: white;
+            height: 100%;
+        }
+        .pollution-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+        }
+        .pollution-img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .card-body-custom {
+            padding: 1.5rem;
+        }
+        .badge-category {
+            background: #e0f2e9;
+            color: #1e6f3f;
+            border-radius: 50px;
+            padding: 5px 12px;
+            font-weight: 600;
+            font-size: 0.75rem;
+        }
+
+        /* Garbage Classification (Chapter dua) */
+        .classification-section {
+            background: #f0f7ea;
+            border-radius: 60px 60px 40px 40px;
+            padding: 3rem 2rem;
+            margin-top: 2rem;
+        }
+        .waste-type {
+            background: white;
+            border-radius: 36px;
+            padding: 1rem;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+        }
+        .waste-type.active {
+            background: #d9f0d1;
+            border: 2px solid #4caf50;
+            transform: scale(1.01);
+        }
+        .waste-icon {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .info-panel {
+            background: white;
+            border-radius: 38px;
+            padding: 1.8rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+
+        /* Tips Section */
+        .tip-box {
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: 0.2s;
+            height: 100%;
+            border: 1px solid #dcf5d2;
+        }
+        .tip-box i {
+            font-size: 2.5rem;
+            color: #4caf50;
+        }
+
+        /* footer */
+        .footer {
+            background: #1e3522;
+            color: #e0f2e9;
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        /* responsif */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .hero-section::before {
+                font-size: 180px;
+                bottom: -10px;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+        .btn-green-outline {
+            border: 2px solid #2e7d32;
+            background: transparent;
+            color: #2e7d32;
+            border-radius: 40px;
+            font-weight: 600;
+            padding: 8px 25px;
+            transition: 0.2s;
+        }
+        .btn-green-outline:hover {
+            background: #2e7d32;
+            color: white;
+        }
